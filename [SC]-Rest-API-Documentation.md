@@ -26,3 +26,5 @@ This document describes the REST services and resources provided by the applicat
 	<usersalt>123</usersalt>
 </user>
 ```
+   * Sample call:
+   <adress>/suppliercenter/ws/resources/authorities/admin
