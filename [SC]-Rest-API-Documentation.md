@@ -1,6 +1,7 @@
 - [Overview](#overview)
 - [Resources](#resources)
   - [Authorities](#authorities)
+    - [Get authorities by username](#get-authorities-by-username)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
