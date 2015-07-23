@@ -10,7 +10,7 @@ This document describes the REST services and resources provided by the applicat
 
 ## Authorities ##
 ### Get authorities by username ###
-* URL: <host.port>/appContext/resources/authorities/{username}
+* URL: <host port>/appContext/resources/authorities/{username}
 * Method: GET
 * Description: Get authorities for an username
 * URL params:
