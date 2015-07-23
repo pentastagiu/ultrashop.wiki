@@ -1,4 +1,0 @@
-### Subdir
-
-* first
-* second
