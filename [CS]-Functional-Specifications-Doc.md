@@ -11,7 +11,7 @@
 
 #Introduction#
 
-The purpose of this document is to present the functional specifications of the “ultraShop” module that acts like an e-commerce system viewed in the perspective of the customer.
+The purpose of this document is to present the functional specifications of the “Customer site” module that acts like an e-commerce system viewed in the perspective of the customer.
 #Overview#
 
 The e-commerce system focuses on creating ways for a customer to be able to purchase an item using online transactions. The application will access data stored in its database and provide an environment  for a process such as a payment transaction, history payment, etc. 
