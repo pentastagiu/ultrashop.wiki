@@ -1,6 +1,6 @@
 - [Overview](#overview)
 - [Resources](#resources)
-  -[Authorities](#Authorities)
+- [Authorities](#Authorities)
 
 
 # Overview #
@@ -27,4 +27,4 @@ This document describes the REST services and resources provided by the applicat
 </user>
 ```
    * Sample call:
-   <adress>/suppliercenter/ws/resources/authorities/admin
+   [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
