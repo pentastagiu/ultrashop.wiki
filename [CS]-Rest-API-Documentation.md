@@ -137,8 +137,8 @@ This document describes the REST services and resources provided by the applicat
 * URL params: 
 * * Required: id = [integer]
 * * Example: id = 1 
-* Response example: 
-* * Content:
+* Response example:      
+     * Content:
 
 ```
 <product>
