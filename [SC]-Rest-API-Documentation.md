@@ -17,7 +17,7 @@ This document describes the REST services and resources provided by the applicat
 * * Required: username = [String]
 * * Example: username = admin
 * Response example:
-* * Content:
+     * * Content:
 ```
 <user>
 	<i1</id>
