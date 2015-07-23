@@ -83,3 +83,20 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
    [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
+
+### Put authorities ###
+* URL:  <host port>/appContext/resources/authorities
+* Method: PUT
+* Descriprion: Put authorities
+* Request example:
+     * Content
+```
+<authorities>
+	<id>1</id>
+	<username>admin</username>
+	<authority>ADMIN</authority>
+</authorities>
+```
+
+   * Sample call:
+   [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
