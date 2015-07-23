@@ -1,12 +1,10 @@
-# Overview
+#Overview#
 
-The project mimics the administration of a showroom page, using web services provided by the Java Spring Framework and rendering views using Java Server Faces (JSF 2.0 and Primefaces).
+Application that acts like an e-commerce system
+
+* Date: 10/06/15
+* Pentalog Iasi
+* Authors : Maria Lăiu, Botnaru Elvis, Nicolae Abăcioaiei, Ionuț Stincescu and Dumitru Lesnic.
 
 
 ## [Rest API wiki page](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation)
-### [Resources](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation#markdown-header-resources)
-* #### [Product](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation#markdown-header-product)
-* #### [Order](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation#markdown-header-order)
-###[Users](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation#markdown-header-users)
-## [User Interface wiki page](https://bitbucket.org/cozma_andrei/showroomproject/wiki/User%20Interface%20Documentation)
-## [Security page](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Security)
