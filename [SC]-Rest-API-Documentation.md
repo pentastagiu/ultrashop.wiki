@@ -81,5 +81,5 @@ This document describes the REST services and resources provided by the applicat
 </authorities>
 ```
 
-    -Sample call:
+   * Sample call:
    [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
