@@ -101,8 +101,7 @@ This document describes the REST services and resources provided by the applicat
     </timeStamp>
 </product>
 ```
-* Sample call:
-[<address>/showroom/ws/resources/products/1](<address>/showroom/ws/resources/products/1)
+* Sample call:`<address>/showroom/ws/resources/products/1`
 
 #### Get total number of products ####
 * Access: admin, operator
