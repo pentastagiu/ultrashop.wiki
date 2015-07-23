@@ -1,6 +1,6 @@
 
-#[Supplier center](https://github.com/dlesnic/ultrashop/wiki/Supplier-center)#
+#[Supplier center](https://github.com/pentastagiu/ultrashop/wiki/Supplier-center)#
 
-#[Customer site](https://github.com/dlesnic/ultrashop/wiki/Customer-site)#
+#[Customer site](https://github.com/pentastagiu/ultrashop/wiki/Customer-site)#
 
-#[Showroom](https://github.com/dlesnic/ultrashop/wiki/Showroom)#
+#[Showroom](https://github.com/pentastagiu/ultrashop/wiki/Showroom)#
