@@ -116,8 +116,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 5
 ```
-* Sample call: 
-[<address>/showroom/resources/products/total](<address>/showroom/resources/products/total)
+* Sample call: `<address>/showroom/resources/products/total`
 
 #### Get all products between two values ####
 * Access: admin, operator
