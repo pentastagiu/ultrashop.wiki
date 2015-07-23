@@ -1,4 +1,48 @@
-[TOC]
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Overview](#overview)
+  - [Authentication](#authentication)
+  - [Resources](#resources)
+    - [Product](#product)
+      - [Get products](#get-products)
+      - [Get product by id](#get-product-by-id)
+      - [Get total number of products](#get-total-number-of-products)
+      - [Get all products between two values](#get-all-products-between-two-values)
+      - [Get stock by product id](#get-stock-by-product-id)
+      - [Create new product](#create-new-product)
+      - [Modify existing product](#modify-existing-product)
+    - [Orders](#orders)
+      - [Get orders](#get-orders)
+      - [Get total number of orders](#get-total-number-of-orders)
+      - [Get all orders  between two values](#get-all-orders--between-two-values)
+      - [Get order by id](#get-order-by-id)
+      - [Send mail to customer](#send-mail-to-customer)
+      - [Cancel order](#cancel-order)
+      - [Set status to ready status for order](#set-status-to-ready-status-for-order)
+      - [Set status to delivered  for order](#set-status-to-delivered--for-order)
+      - [Retrieves delivery stock](#retrieves-delivery-stock)
+      - [Register order](#register-order)
+    - [Features](#features)
+      - [Get features by product id](#get-features-by-product-id)
+      - [Create new feature for a product](#create-new-feature-for-a-product)
+      - [Modify a feature for a product](#modify-a-feature-for-a-product)
+    - [Description](#description)
+      - [Get product description by product id](#get-product-description-by-product-id)
+      - [Create description for a product](#create-description-for-a-product)
+      - [Modify a description for a product](#modify-a-description-for-a-product)
+    - [Feature description](#feature-description)
+      - [Get feature descriptions by product id](#get-feature-descriptions-by-product-id)
+      - [Create new feature description for a product](#create-new-feature-description-for-a-product)
+      - [Modify a feature description for a product](#modify-a-feature-description-for-a-product)
+  - [Users](#users)
+    - [Register user](#register-user)
+    - [Register user for web service](#register-user-for-web-service)
+    - [Authenticate user for web service](#authenticate-user-for-web-service)
+  - [Internationalization](#internationalization)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 # Overview #
 This document describes the REST services and resources provided by the application showroom.
 ## Authentication ##
