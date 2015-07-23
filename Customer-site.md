@@ -6,8 +6,8 @@ Application that acts like an e-commerce system
 * Pentalog Iasi
 * Authors : Andrei Cozma and Bogdan Popovici
 
-#[Functional Specifications Document](https://bitbucket.org/cozma_andrei/ultrashop/wiki/Functional%20Specifications%20Doc)#
+#[Functional Specifications Document](https://github.com/pentastagiu/ultrashop/wiki/%5BCS%5D-Functional-Specifications-Doc)#
 
-#[Tehnical Specifications Document](https://bitbucket.org/cozma_andrei/ultrashop/wiki/Technical%20Specifications%20Doc)#
+#[Tehnical Specifications Document](https://github.com/pentastagiu/ultrashop/wiki/%5BCS%5D-Technical-Specifications-Doc)#
 
-#[Rest API Documentation](https://bitbucket.org/cozma_andrei/ultrashop/wiki/Rest%20API%20Documentation)#
+#[Rest API Documentation](https://github.com/pentastagiu/ultrashop/wiki/%5BCS%5D-Rest-API-Documentation)#
