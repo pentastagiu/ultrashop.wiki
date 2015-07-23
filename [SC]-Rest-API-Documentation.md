@@ -106,7 +106,7 @@ This document describes the REST services and resources provided by the applicat
 ### Get authorities by user token ###
 * URL: <host port>/appContext/resources/authorities
 * Method: GET
-* Description: Get authorities for an username
+* Description: Get authorities for an user
 * Response example:
    * Content:
 ```
