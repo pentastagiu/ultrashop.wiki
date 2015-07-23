@@ -127,8 +127,8 @@ This document describes the REST services and resources provided by the applicat
      ...
 </products>
 ```
-* Sample call: [/suppliercenter/ws/products]()
-[<address>/ultrashop/ws/products](<address>/ultrashop/ws/products)
+* Sample call: 
+[<address>/suppliercenter/ws/products](<address>)
 
 ### Get product by id ###
 * URL: <host.port>/appContext/ws/products/{id} 
@@ -148,7 +148,7 @@ This document describes the REST services and resources provided by the applicat
 </product>
 ```
 * Sample call:
-[<address>/ultrashop/ws/products/1](<address>/ultrashop/ws/products/1)
+[<address>/suppliercenter/ws/products/1](<address>/suppliercenter/ws/products/1)
 
 ### Put product  ###
 * URL: <host.port>/appContext/ws/products
