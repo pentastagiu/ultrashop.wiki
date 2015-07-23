@@ -14,10 +14,10 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET
 * Description: Get authorities for an username
 * URL params:
-* * Required: username = [String]
-* * Example: username = admin
+     * Required: username = [String]
+     * Example: username = admin
 * Response example:
-     * * Content:
+    * Content:
 ```
 <user>
 	<i1</id>
