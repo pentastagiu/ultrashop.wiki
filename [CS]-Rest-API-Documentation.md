@@ -128,7 +128,7 @@ This document describes the REST services and resources provided by the applicat
 </products>
 ```
 * Sample call: 
-[<address>/suppliercenter/ws/products](<address>)
+[<address>/ultrashop/ws/products](<address>)
 
 ### Get product by id ###
 * URL: <host.port>/appContext/ws/products/{id} 
