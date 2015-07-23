@@ -40,10 +40,10 @@ This document describes the REST services and resources provided by the applicat
 ```
 <users>
    <user>
-     <i1</id>
-     <username>admin</username>
-     <token>172eee54aa664e9dd0536b063796e54e</token>
-     <usersalt>123</usersalt>
+      <i1</id>
+      <username>admin</username>
+      <token>172eee54aa664e9dd0536b063796e54e</token>
+      <usersalt>123</usersalt>
    </user>
 ............
 <users>
