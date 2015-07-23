@@ -145,8 +145,7 @@ This document describes the REST services and resources provided by the applicat
     ...
 </list>
 ```
-* Sample call: 
-[<address>showroom/ws/resources/products/1/10](<address>showroom/ws/resources/products/1/10)
+* Sample call: `<address>showroom/ws/resources/products/1/10`
 
 #### Get stock by product id ####
 * Access: admin, operator
@@ -174,8 +173,7 @@ This document describes the REST services and resources provided by the applicat
     <stock>33</stock>
 </availabilityStock>
 ```
-* Sample call: 
-[<address>showroom/ws/resources/products/productstock/1](<address>showroom/ws/resources/products/productstock/1)
+* Sample call: `<address>showroom/ws/resources/products/productstock/1`
 
 #### Create new product  ####
 * Access: admin
@@ -206,8 +204,7 @@ This document describes the REST services and resources provided by the applicat
     </timeStamp>
 </product>
 ```
-* Sample call: 
-[<address>showroom/ws/resources/products](<address>showroom/ws/resources/products)
+* Sample call: `<address>showroom/ws/resources/products`
 
 #### Modify existing product  ####
 * Access: admin
@@ -238,8 +235,7 @@ This document describes the REST services and resources provided by the applicat
     </timeStamp>
 </product>
 ```
-* Sample call: 
-[<address>showroom/ws/resources/products](<address>showroom/ws/resources/products)
+* Sample call: `<address>showroom/ws/resources/products`
 
 ### Orders###
 
@@ -276,8 +272,7 @@ This document describes the REST services and resources provided by the applicat
     </order>
 </orders>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders](<address>/showroom/ws/resources/orders)
+* Sample Postman call: `<address>/showroom/ws/resources/orders`
 
 #### Get total number of orders ####
 * Access: admin, operator
@@ -292,8 +287,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 5
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/total](<address>/showroom/ws/resources/orders/total)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/total`
 
 #### Get all orders  between two values ####
 * Access: admin, operator
@@ -328,8 +322,7 @@ This document describes the REST services and resources provided by the applicat
     </order>
 </orders>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/{offset}/{limit}](<address>/showroom/ws/resources/orders/{offset}/{limit})
+* Sample Postman call: `<address>/showroom/ws/resources/orders/{offset}/{limit}`
 
 #### Get order by id ####
 * Access: admin, operator
@@ -367,8 +360,7 @@ This document describes the REST services and resources provided by the applicat
     <status>WAITING_ARRIVAL</status>
 </order>
 ```
-* Sample call:
-[<address>/showroom/ws/resources/orders/51](<address>/showroom/ws/resources/orders/51)
+* Sample call:`<address>/showroom/ws/resources/orders/51`
 
 #### Send mail to customer ####
 * Access: admin, operator
@@ -391,8 +383,7 @@ This document describes the REST services and resources provided by the applicat
   <oDate>2014-11-05T00:00:00+02:00</oDate>
 </order>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/total](<address>/showroom/ws/resources/orders/send)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/send`
 
 #### Cancel order ####
 * Access: admin, operator
@@ -415,8 +406,7 @@ This document describes the REST services and resources provided by the applicat
   <oDate>2014-11-05T00:00:00+02:00</oDate>
 </order>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/cancel](<address>/showroom/ws/resources/orders/cancel)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/cancel`
 
 #### Set status to ready status for order ####
 * Access: admin, operator
@@ -439,8 +429,7 @@ This document describes the REST services and resources provided by the applicat
   <oDate>2014-11-05T00:00:00+02:00</oDate>
 </order>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/ready](<address>/showroom/ws/resources/orders/ready)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/ready`
 
 #### Set status to delivered  for order ####
 * Access: admin, operator
@@ -463,8 +452,7 @@ This document describes the REST services and resources provided by the applicat
   <oDate>2014-11-05T00:00:00+02:00</oDate>
 </order>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/finish](<address>/showroom/ws/resources/orders/finish)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/finish`
 
 #### Retrieves delivery stock ####
 * Access: admin, operator
@@ -530,8 +518,7 @@ This document describes the REST services and resources provided by the applicat
   ...
 </list>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders/delivery](<address>/showroom/ws/resources/orders/delivery)
+* Sample Postman call: `<address>/showroom/ws/resources/orders/delivery`
 
 #### Register order ####
 * Access: admin, operator
@@ -579,8 +566,7 @@ This document describes the REST services and resources provided by the applicat
     <oDate>2014-11-05T00:00:00+02:00</oDate>
 </order>
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/orders](<address>/showroom/ws/resources/orders)
+* Sample Postman call: `<address>/showroom/ws/resources/orders`
 
 ### Features###
 #### Get features by product id ####
@@ -628,8 +614,7 @@ This document describes the REST services and resources provided by the applicat
 </list>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/features/1651](<address>/showroom/ws/resources/features/1651)
+* Sample Postman call: `<address>/showroom/ws/resources/features/1651`
 
 #### Create new feature for a product ####
 * Access: admin
@@ -670,8 +655,7 @@ This document describes the REST services and resources provided by the applicat
 </feature>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/features](<address>/showroom/ws/resources/features)
+* Sample Postman call: `<address>/showroom/ws/resources/features`
 
 #### Modify a feature for a product ####
 * Access: admin
@@ -708,8 +692,7 @@ This document describes the REST services and resources provided by the applicat
 </feature> 
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/features](<address>/showroom/ws/resources/features)
+* Sample Postman call: `<address>/showroom/ws/resources/features`
 
 ### Description###
 #### Get product description by product id ####
@@ -741,8 +724,7 @@ This document describes the REST services and resources provided by the applicat
 </productDescription>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/description/2201](<address>/showroom/ws/resources/description/2201)
+* Sample Postman call: `<address>/showroom/ws/resources/description/2201`
 
 #### Create description for a product ####
 * Access: admin
@@ -783,8 +765,7 @@ This document describes the REST services and resources provided by the applicat
 </productDescription> 
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/description](<address>/showroom/ws/resources/description)
+* Sample Postman call: `<address>/showroom/ws/resources/description`
 
 #### Modify a description for a product ####
 * Access: admin
@@ -823,8 +804,7 @@ This document describes the REST services and resources provided by the applicat
 </productDescription> 
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/description](<address>/showroom/ws/resources/description)
+* Sample Postman call: `<address>/showroom/ws/resources/description`
 
 ### Feature description###
 #### Get feature descriptions by product id ####
@@ -834,11 +814,11 @@ This document describes the REST services and resources provided by the applicat
 * Description: Get all feature descriptions of a product with the given id. 
 * URL params: 
 * * Required: id = [integer]
-* * Example: id = 1651
+     * Example: id = 1651
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <list>
@@ -885,9 +865,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT
 * Description: Create a feature description section for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <featureDescription>
@@ -902,7 +882,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <featureDescription>
@@ -930,9 +910,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST 
 * Description:Modify a feature description for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <featureDescription>
@@ -947,7 +927,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <featureDescription>
@@ -966,8 +946,7 @@ This document describes the REST services and resources provided by the applicat
 </featureDescription>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/featureDescription](<address>/showroom/ws/resources/featureDescription)
+* Sample Postman call: `<address>/showroom/ws/resources/featureDescription`
 
 ## Users ##
 ### Register user  ###
@@ -976,7 +955,7 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT 
 * Description: Create a new user and store credentials in the database.
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <list>
@@ -993,7 +972,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <users>
@@ -1004,8 +983,7 @@ This document describes the REST services and resources provided by the applicat
 </users>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/users](<address>/showroom/ws/users)
+* Sample Postman call: `<address>/showroom/ws/users`
 
 ### Register user for web service ###
 * Access: admin
@@ -1013,7 +991,7 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT 
 * Description: Create a new user that can consume web services and store credentials in the database.
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <users>
@@ -1023,7 +1001,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <users>
@@ -1034,8 +1012,7 @@ This document describes the REST services and resources provided by the applicat
 </users>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/users/singup](<address>/showroom/ws/users/singup)
+* Sample Postman call: `<address>/showroom/ws/users/singup`
 
 ### Authenticate user for web service ###
 * Access: any
@@ -1043,7 +1020,7 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT 
 * Description: Authenticate user with credentials stored in the database and return a token that the user can use to acces web services
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <users>
@@ -1054,26 +1031,24 @@ This document describes the REST services and resources provided by the applicat
 
 * Response example: username:1424871084775:b468fadf3d78fdd0ddcdd4223a0ff0b5d43e9ab157b96b932609d4d589d32b0465bf849947c986deec24c76da5b0ba3c47c4e50c652738a415726987435d2417
 
-* Sample Postman call: 
-[<address>/showroom/ws/users/authentication](<address>/showroom/ws/users/authentication)
+* Sample Postman call: `<address>/showroom/ws/users/authentication`
 
 ##Internationalization##
- ### Get json###
 
 * Access: admin, operator, user
 * URL: <host.port>/appContext/ws/bundle/{langKey}
 * Method: GET 
 * Description: Get information from the bundle file for a specified language and convert it into a json format string
 * URL params: 
-* * Required: langKey= [string]
-* * Example: langKey = en 
+     * Required: langKey= [string]
+     * Example: langKey = en 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
-#!json
+
 
 {
     "product-stock": "Product Stock",
@@ -1127,5 +1102,4 @@ This document describes the REST services and resources provided by the applicat
     "actions": "Actions"
 }
 ```
-* Sample Postman call: 
-[<address>/showroom/ws/resources/bundle/en](<address>/showroom/ws/resources/bundle/en)
+* Sample Postman call: `<address>/showroom/ws/resources/bundle/en`
