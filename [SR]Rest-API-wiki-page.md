@@ -59,9 +59,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get all products from products list 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <list>
@@ -84,12 +84,12 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get product information from product list by id 
 * URL params: 
-* * Required: id = [integer]
-* * Example: id = 1 
+     * Required: id = [integer]
+     * Example: id = 1 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <product>
@@ -109,9 +109,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get number of products from products list 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 5
@@ -124,14 +124,14 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET
 * Description: Get all products between two values
 * URL params:
-* * Required: offset= [integer]
-* * Required: limit= [integer]
-* * Example: offset= 1
-* * Example: limit= 10
+     * Required: offset= [integer]
+     * Required: limit= [integer]
+     * Example: offset= 1
+     * Example: limit= 10
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 ```
 <list>
     <product>
@@ -153,12 +153,12 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET
 * Description: Get product stock from product list by id
 * URL params:
-* * Required: id = [integer]
-* * Example: id = 1
+     * Required: id = [integer]
+     * Example: id = 1
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 ```
 <availabilityStock>
     <id>1</id>
@@ -181,9 +181,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT
 * Description: Create a new product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <product>
@@ -193,7 +193,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 ```
 <product>
     <id>8655</id>
@@ -212,9 +212,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description:Modify data of an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <product>
@@ -224,7 +224,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 ```
 <product>
     <id> 702 </id>
@@ -245,9 +245,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get all orders from the orders list. 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <orders>
@@ -280,9 +280,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get total number of orders
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 5
@@ -295,9 +295,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get all orders  between two values
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <orders>
@@ -330,12 +330,12 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get information from the orders list for an order with the given id 
 * URL params: 
-* * Required: id = [integer]
-* * Example: id = 51 
+     * Required: id = [integer]
+     * Example: id = 51 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -368,9 +368,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description: Sends a mail to the customer
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -391,9 +391,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description: Cancel order
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -414,9 +414,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description: Set status to ready for order
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -437,9 +437,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description: Set status to delivered for order
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -460,9 +460,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST
 * Description: Retrieves delivery stock 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -477,7 +477,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <list>
@@ -526,9 +526,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT 
 * Description: Create an order and save its content in the data base. This operation updates the delivery stock and availability stock as well.
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <order>
@@ -543,7 +543,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 ```
 <order>
     <customer>
@@ -575,12 +575,12 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get all features of a product with the given id 
 * URL params: 
-* * Required: id = [integer]
-* * Example: id = 1651 
+     * Required: id = [integer]
+     * Example: id = 1651 
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <list>
@@ -622,9 +622,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT 
 * Description: Create a feature for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <feature>
@@ -637,7 +637,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <feature>
@@ -663,9 +663,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST 
 * Description:Modify a feature for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <feature>
@@ -679,7 +679,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <feature>
@@ -701,12 +701,12 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get overall description of a product with the given id 
 * URL params: 
-* * Required: id = [integer]
-* * Example: id = 2201
+     * Required: id = [integer]
+     * Example: id = 2201
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <productDescription>
@@ -732,9 +732,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: PUT
 * Description: Create a description for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 
 ```
 <productDescription>
@@ -747,7 +747,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <productDescription>
@@ -773,9 +773,9 @@ This document describes the REST services and resources provided by the applicat
 * Method: POST 
 * Description:Modify the overall description for an existing product
 * Header params:
-* * Authorization = token
+     * Authorization = token
 * Request example: 
-* * Content:
+     * Content:
 ```
 <productDescription>
     <description>new content here</description>
@@ -787,7 +787,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 
 * Response example: 
-* * Content:
+     * Content:
 
 ```
 <productDescription>
@@ -813,7 +813,7 @@ This document describes the REST services and resources provided by the applicat
 * Method: GET 
 * Description: Get all feature descriptions of a product with the given id. 
 * URL params: 
-* * Required: id = [integer]
+     * Required: id = [integer]
      * Example: id = 1651
 * Header params:
      * Authorization = token
@@ -856,8 +856,7 @@ This document describes the REST services and resources provided by the applicat
 </list>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/featureDescription/1651](<address>/showroom/ws/resources/featureDescription/1651)
+* Sample Postman call: `<address>/showroom/ws/resources/featureDescription/1651`
 
 #### Create new feature description for a product ####
 * Access: admin
@@ -901,8 +900,7 @@ This document describes the REST services and resources provided by the applicat
 </featureDescription>
 ```
 
-* Sample Postman call: 
-[<address>/showroom/ws/resources/featureDescription](<address>/showroom/ws/resources/featureDescription)
+* Sample Postman call: `<address>/showroom/ws/resources/featureDescription`
 
 #### Modify a feature description for a product ####
 * Access: admin
