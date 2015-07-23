@@ -55,7 +55,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get products ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products
+* URL: `<host.port>/appContext/ws/resources/products`
 * Method: GET 
 * Description: Get all products from products list 
 * Header params:
@@ -80,7 +80,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get product by id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/{id} 
+* URL: `<host.port>/appContext/ws/resources/products/{id} `
 * Method: GET 
 * Description: Get product information from product list by id 
 * URL params: 
@@ -105,7 +105,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get total number of products ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/total
+* URL: `<host.port>/appContext/ws/resources/products/total`
 * Method: GET 
 * Description: Get number of products from products list 
 * Header params:
@@ -120,7 +120,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get all products between two values ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/{offset}/{limit}
+* URL: `<host.port>/appContext/ws/resources/products/{offset}/{limit}`
 * Method: GET
 * Description: Get all products between two values
 * URL params:
@@ -149,7 +149,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get stock by product id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/productstock/{id}
+* URL: `<host.port>/appContext/ws/resources/products/productstock/{id}`
 * Method: GET
 * Description: Get product stock from product list by id
 * URL params:
@@ -177,7 +177,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Create new product  ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products
+* URL: `<host.port>/appContext/ws/resources/products`
 * Method: PUT
 * Description: Create a new product
 * Header params:
@@ -208,7 +208,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Modify existing product  ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products
+* URL: `<host.port>/appContext/ws/resources/products`
 * Method: POST
 * Description:Modify data of an existing product
 * Header params:
@@ -241,7 +241,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get orders ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders
+* URL: `<host.port>/appContext/ws/resources/orders`
 * Method: GET 
 * Description: Get all orders from the orders list. 
 * Header params:
@@ -276,7 +276,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get total number of orders ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/total
+* URL: `<host.port>/appContext/ws/resources/orders/total`
 * Method: GET 
 * Description: Get total number of orders
 * Header params:
@@ -291,7 +291,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get all orders  between two values ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/{offset}/{limit}
+* URL: `<host.port>/appContext/ws/resources/orders/{offset}/{limit}`
 * Method: GET 
 * Description: Get all orders  between two values
 * Header params:
@@ -326,7 +326,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Get order by id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/{id} 
+* URL: `<host.port>/appContext/ws/resources/orders/{id}` 
 * Method: GET 
 * Description: Get information from the orders list for an order with the given id 
 * URL params: 
@@ -364,7 +364,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Send mail to customer ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/send
+* URL: `<host.port>/appContext/ws/resources/orders/send`
 * Method: POST
 * Description: Sends a mail to the customer
 * Header params:
@@ -387,7 +387,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Cancel order ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/cancel
+* URL: `<host.port>/appContext/ws/resources/orders/cancel`
 * Method: POST
 * Description: Cancel order
 * Header params:
@@ -410,7 +410,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Set status to ready status for order ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/ready
+* URL: `<host.port>/appContext/ws/resources/orders/ready`
 * Method: POST
 * Description: Set status to ready for order
 * Header params:
@@ -433,7 +433,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Set status to delivered  for order ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/finish
+* URL: `<host.port>/appContext/ws/resources/orders/finish`
 * Method: POST
 * Description: Set status to delivered for order
 * Header params:
@@ -456,7 +456,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Retrieves delivery stock ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders/delivery
+* URL: `<host.port>/appContext/ws/resources/orders/delivery`
 * Method: POST
 * Description: Retrieves delivery stock 
 * Header params:
@@ -522,7 +522,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Register order ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/orders
+* URL: `<host.port>/appContext/ws/resources/orders`
 * Method: PUT 
 * Description: Create an order and save its content in the data base. This operation updates the delivery stock and availability stock as well.
 * Header params:
@@ -571,7 +571,7 @@ This document describes the REST services and resources provided by the applicat
 ### Features###
 #### Get features by product id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/features/{id} 
+* URL: `<host.port>/appContext/ws/resources/products/features/{id}` 
 * Method: GET 
 * Description: Get all features of a product with the given id 
 * URL params: 
@@ -618,7 +618,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Create new feature for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/features
+* URL: `<host.port>/appContext/ws/resources/products/features`
 * Method: PUT 
 * Description: Create a feature for an existing product
 * Header params:
@@ -659,7 +659,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Modify a feature for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/features
+* URL: `<host.port>/appContext/ws/resources/products/features`
 * Method: POST 
 * Description:Modify a feature for an existing product
 * Header params:
@@ -697,7 +697,7 @@ This document describes the REST services and resources provided by the applicat
 ### Description###
 #### Get product description by product id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/description/{id} 
+* URL: `<host.port>/appContext/ws/resources/products/description/{id}` 
 * Method: GET 
 * Description: Get overall description of a product with the given id 
 * URL params: 
@@ -728,7 +728,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Create description for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/description
+* URL: `<host.port>/appContext/ws/resources/products/description`
 * Method: PUT
 * Description: Create a description for an existing product
 * Header params:
@@ -769,7 +769,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Modify a description for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/description
+* URL: `<host.port>/appContext/ws/resources/products/description`
 * Method: POST 
 * Description:Modify the overall description for an existing product
 * Header params:
@@ -809,7 +809,7 @@ This document describes the REST services and resources provided by the applicat
 ### Feature description###
 #### Get feature descriptions by product id ####
 * Access: admin, operator
-* URL: <host.port>/appContext/ws/resources/products/featureDescription/{id} 
+* URL: `<host.port>/appContext/ws/resources/products/featureDescription/{id}` 
 * Method: GET 
 * Description: Get all feature descriptions of a product with the given id. 
 * URL params: 
@@ -860,7 +860,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Create new feature description for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/featureDescription
+* URL: `<host.port>/appContext/ws/resources/products/featureDescription`
 * Method: PUT
 * Description: Create a feature description section for an existing product
 * Header params:
@@ -904,7 +904,7 @@ This document describes the REST services and resources provided by the applicat
 
 #### Modify a feature description for a product ####
 * Access: admin
-* URL: <host.port>/appContext/ws/resources/products/featureDescription
+* URL: `<host.port>/appContext/ws/resources/products/featureDescription`
 * Method: POST 
 * Description:Modify a feature description for an existing product
 * Header params:
@@ -949,7 +949,7 @@ This document describes the REST services and resources provided by the applicat
 ## Users ##
 ### Register user  ###
 * Access: admin
-* URL: <host.port>/appContext/ws/users
+* URL: `<host.port>/appContext/ws/users`
 * Method: PUT 
 * Description: Create a new user and store credentials in the database.
 * Request example: 
@@ -985,7 +985,7 @@ This document describes the REST services and resources provided by the applicat
 
 ### Register user for web service ###
 * Access: admin
-* URL: <host.port>/appContext/ws/users/singup
+* URL: `<host.port>/appContext/ws/users/singup`
 * Method: PUT 
 * Description: Create a new user that can consume web services and store credentials in the database.
 * Request example: 
@@ -1014,7 +1014,7 @@ This document describes the REST services and resources provided by the applicat
 
 ### Authenticate user for web service ###
 * Access: any
-* URL: <host.port>/appContext/ws/users/authentication
+* URL: `<host.port>/appContext/ws/users/authentication`
 * Method: PUT 
 * Description: Authenticate user with credentials stored in the database and return a token that the user can use to acces web services
 * Request example: 
@@ -1034,7 +1034,7 @@ This document describes the REST services and resources provided by the applicat
 ##Internationalization##
 
 * Access: admin, operator, user
-* URL: <host.port>/appContext/ws/bundle/{langKey}
+* URL: `<host.port>/appContext/ws/bundle/{langKey}`
 * Method: GET 
 * Description: Get information from the bundle file for a specified language and convert it into a json format string
 * URL params: 
