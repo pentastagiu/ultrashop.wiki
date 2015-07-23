@@ -127,7 +127,7 @@ This document describes the REST services and resources provided by the applicat
      ...
 </products>
 ```
-* Sample call: 
+* Sample call: [sdgafdgadfg](#)
 [<address>/ultrashop/ws/products](<address>/ultrashop/ws/products)
 
 ### Get product by id ###
