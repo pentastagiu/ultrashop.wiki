@@ -3,6 +3,8 @@
   - [Authorities](#authorities)
     - [Get authorities by username](#get-authorities-by-username)
     - [Get authorities](#get-authorities)
+    - [Post authorities](#post-authorities)
+    - [Put authorities](#put-authorities)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
@@ -45,4 +47,39 @@ This document describes the REST services and resources provided by the applicat
 ```
 
    * Sample call:
+   [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
+
+
+### Get authorities ###
+* URL: <host port>/appContext/resources/authorities
+* Method: GET
+* Description: Get all authorities
+* Response example:
+   * Content:
+```
+<authorities>
+	<id>1</id>
+	<username>admin</username>
+	<authority>ADMIN</authority>
+</authorities>
+```
+
+   * Sample call:
+   [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
+
+### Post authorities ###
+* URL:  <host port>/appContext/resources/authorities
+* Method: POST
+* Descriprion: Post authorities
+* Request example:
+     * Content
+```
+<authorities>
+	<id>1</id>
+	<username>admin</username>
+	<authority>ADMIN</authority>
+</authorities>
+```
+
+     * Sample call:
    [<address>suppliercenter/ws/resources/authorities](<address>suppliercenter/ws/resources/authorities)
