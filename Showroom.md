@@ -48,7 +48,7 @@ This document describes the REST services and resources provided by the applicat
 ## Authentication ##
 * In order to use any of the resource services, a consumer must have a token. To have a token, the consumer must use a service that generates that token. For information on how to register a user and get a token , use the following links:
 * [Register user for web service](https://github.com/pentastagiu/ultrashop/wiki/Showroom#register-user-for-web-service) 
-* * [Authenticate user for web service](https://bitbucket.org/cozma_andrei/showroomproject/wiki/Rest%20API%20Documentation#markdown-header-authenticate-user-for-web-service) 
+* [Authenticate user for web service](https://github.com/pentastagiu/ultrashop/wiki/Showroom#authenticate-user-for-web-service) 
 
 ## Resources ##
 ### Product ###
