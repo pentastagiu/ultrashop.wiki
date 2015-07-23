@@ -20,12 +20,11 @@ This document describes the REST services and resources provided by the applicat
 * Response example:
    * Content:
 ```
-<user>
-	<i1</id>
+<authorities>
+	<id>1</id>
 	<username>admin</username>
-	<token>172eee54aa664e9dd0536b063796e54e</token>
-	<usersalt>123</usersalt>
-</user>
+	<authority>ADMIN</authority>
+</authorities>
 ```
 
    * Sample call:
@@ -38,15 +37,11 @@ This document describes the REST services and resources provided by the applicat
 * Response example:
    * Content:
 ```
-<users>
-     <user>
-          <i1</id>
-          <username>admin</username>
-          <token>172eee54aa664e9dd0536b063796e54e</token>
-          <usersalt>123</usersalt>
-     </user>
-............
-<users>
+<authorities>
+	<id>1</id>
+	<username>admin</username>
+	<authority>ADMIN</authority>
+</authorities>
 ```
 
    * Sample call:
