@@ -76,8 +76,7 @@ This document describes the REST services and resources provided by the applicat
     ...
 </list>
 ```
-* Sample call: 
-[<address>/showroom/resources/products](<address>/showroom/resources/products)
+* Sample call: `<address>/showroom/resources/products`
 
 #### Get product by id ####
 * Access: admin, operator
