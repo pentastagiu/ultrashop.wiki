@@ -143,6 +143,7 @@ This document describes the REST services and resources provided by the applicat
 		<active>true</active>
 	</supplier>
 </product>
+```
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
