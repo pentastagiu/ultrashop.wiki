@@ -22,7 +22,7 @@ The purpose of this document is to present the technical specifications of the "
 
 "Supplier center" is a web application that will be developped in a Java runtime environment. It will be realized using both back-end and front-end elements.
 
-![technical4.png](https://bitbucket.org/repo/rynr4n/images/2000357776-technical4.png)
+![technical4.png](http://i.imgur.com/mdR6B4B.png)
 
 # System Requirements #
 
