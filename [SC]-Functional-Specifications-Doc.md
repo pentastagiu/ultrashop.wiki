@@ -63,7 +63,7 @@ The page contains a grid view of all stocks avaible.The table contains informati
 ## Operator page ##
 **Admin only**
 
-The page contains a grid view of all operators.The table contains informations about name.
+The page contains a grid view of all operators.
 
 * Add operator - register a opperator.
 * Delete operator - remove the operator from the grid view and database.
