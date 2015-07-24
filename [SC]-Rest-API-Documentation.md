@@ -43,6 +43,9 @@
     - [Get orders per page](#get-orders-per-page)
   - [User](#user)
     - [Get user by username](#get-user-by-username)
+    - [Get operators](#get-operators)
+    - [Delete operator](#delete-operator)
+    - [Change password](#change-password)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
