@@ -13,6 +13,8 @@
     - [Put product](#put-product)
     - [Post product](#post-product)
     - [Delete product](#delete-product)
+    - [Count products](#count-products)
+
 
 
 
@@ -280,3 +282,16 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
+
+### Count products ###
+* URL: <host port>/appContext/resources/products/count
+* Method: GET
+* Description: Count the products from database
+* Response example:
+     * Content:
+```
+482
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products/count](<address>suppliercenter/ws/resources/products/count)
