@@ -17,7 +17,7 @@
     - [Get products per page](#get-products-per-page)
   - [Supplier](#supplier)
     - [Get suppliers](#get-suppliers)
-    - [Get suppliers by id](#get-suppliers-by-id)
+    - [Get supplier by id](#get-supplier-by-id)
 
 
 # Overview #
@@ -354,7 +354,7 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
 
-### Get suppliers by id ###
+### Get supplier by id ###
 * URL: <host port>/appContext/resources/suppliers/{id}
 * Method: GET
 * Description: Get supplier by id
