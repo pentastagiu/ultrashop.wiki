@@ -150,3 +150,33 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
+
+### Get products by supplier id ###
+* URL: <host port>/appContext/resources/products/supplierId={id}
+* Method: GET
+* Description: Find all products from a supplier
+* URL params:
+     * Required: supplierId: [Integer]
+     * Example: supplierId = 51
+* Response example:
+     * Content:
+```
+<products>
+     <product>
+	   <id>101</id>
+	   <name>TV Smart LED</name>
+	   <price>328</price>
+	   <supplier>
+		   <id>51</id>
+		   <name>Samsung</name>
+		   <email>sam@samsung.com</email>
+		   <contactDetails>Bucharest, Romania</contactDetails>
+		   <active>true</active>
+	   </supplier>
+     </product>
+.......
+<products>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products/supplierId=51](<address>suppliercenter/ws/resources/products/supplierId=51)
