@@ -10,6 +10,7 @@
     - [Get products](#get-products)
     - [Get products by supplier id](#get-products-by-supplier-id)
     - [Get product by id](#get-product-by-id)
+    - [Put product](#put-product)
 
 
 
@@ -100,7 +101,6 @@ This document describes the REST services and resources provided by the applicat
      * Content
 ```
 <authorities>
-	<id>1</id>
 	<username>admin</username>
 	<authority>ADMIN</authority>
 </authorities>
@@ -210,3 +210,30 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products/101](<address>suppliercenter/ws/resources/products/101)
+
+### Put product ###
+* URL: <host port>/appContext/resources/products
+* Method: PUT
+* Description: Create a product
+* Request example:
+     * Content: 
+```
+<products>
+     <product>
+	   <id>101</id>
+	   <name>TV Smart LED</name>
+	   <price>328</price>
+	   <supplier>
+		   <id>51</id>
+		   <name>Samsung</name>
+		   <email>sam@samsung.com</email>
+		   <contactDetails>Bucharest, Romania</contactDetails>
+		   <active>true</active>
+	   </supplier>
+     </product>
+.......
+<products>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
