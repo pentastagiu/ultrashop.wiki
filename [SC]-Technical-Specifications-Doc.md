@@ -54,7 +54,7 @@ The development of the "Supplier center" application is realised by the use of t
 
 # Environment usage and dependencies #
 
-"UltraShop" wil be developped in Eclipse, as a Maven Web application. The project will be deployed on the Apache Tomcat  server. There will be used dependencies for data base connection, Spring  and Java Server Faces integration.
+"Supplier center" wil be developped in Eclipse, as a Maven Web application. The project will be deployed on the Apache Tomcat  server. There will be used dependencies for data base connection, Spring  and Java Server Faces integration.
 
 # Implementation #
 
