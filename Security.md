@@ -16,7 +16,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-[TOC]
 # Overview #
 This document describes the spring security provided by the application showroom.
 ## Config-File ##
