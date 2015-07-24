@@ -886,3 +886,35 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
  
+### Post order ###
+* URL: <host port>/appContext/resources/orders
+* Method: POST
+* Description: Post order 
+* Request example:
+     * Content:
+
+```
+<order>
+	<id>11</id>
+	<product>
+		<id>11</id>
+		<name>Telephone S6</name>
+		<price>512</price>
+		<supplier>
+			<id>51</id>
+			<name>Samsung</name>
+			<email>sam@samsung.com</email>
+			<contactDetails>Bucharest, Romania</contactDetails>
+			<active>true</active>
+		</supplier>
+	</product>
+	<quantity>4</quantity>
+	<expectedDate>2015-07-30</expectedDate>
+	<deliveredDate />
+	<status>PLACED</status>
+</order>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
+ 
