@@ -21,6 +21,9 @@
     - [Post supplier](#post-supplier)
     - [Put supplier](#put-supplier)
     - [Delete supplier](#delete-supplier)
+    - [Count active suppliers](#count-active-suppliers)
+    - [Count inactive suppliers](#count-inactive-suppliers)
+    - [Get suppliers per page](#get-suppliers-per-page)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
@@ -429,3 +432,15 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
+
+### Count active suppliers ###
+* URL: <host port>/appContext/resources/suppliers/count-active
+* Method: GET
+* Description: Count active suppliers
+* Response example: 
+     * Content: 
+```
+231
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers/count-active](<address>suppliercenter/ws/resources/suppliers/count-active)
