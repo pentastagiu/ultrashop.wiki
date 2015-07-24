@@ -9,4 +9,4 @@ Application that acts like an e-commerce system
 
 ## [Rest API Documentation](https://github.com/pentastagiu/ultrashop/wiki/%5BSR%5DRest-API-Documentation)
 ## [Security](https://github.com/pentastagiu/ultrashop/wiki/%5BSR%5DSecurity)
-
+## [User Interface Documentation](https://github.com/pentastagiu/ultrashop/wiki/%5BSR%5DUser-Interface-Documentation)
