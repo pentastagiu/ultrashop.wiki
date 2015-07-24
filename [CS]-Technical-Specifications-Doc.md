@@ -100,7 +100,7 @@ The search feature will use the Sol-r server.
 
 The application content will be stored on a cdn accesed with the nginx server. 
 
-![nginx-logo-1.png](https://bitbucket.org/repo/rynr4n/images/2618158582-nginx-logo-1.png)
+![nginx-logo-1.png](http://i.imgur.com/RUrT6rT.png)
 
 ### Model implementation ###
  As mentioned before, the data is stored in an Oracle database. The connection between the database and the application is realized using the Java Persistence Application Programming Interface ( API) and the Java Persistence API Repository. The JPA framework is used to create the model of the application viewed from a database perspective. The following illustration presents the primary models and their links in the database.
