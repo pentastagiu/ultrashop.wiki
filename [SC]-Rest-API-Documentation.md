@@ -14,7 +14,7 @@
     - [Post product](#post-product)
     - [Delete product](#delete-product)
     - [Count products](#count-products)
-
+    - [Get products per page](#get-products-per-page)
 
 
 
@@ -295,3 +295,37 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products/count](<address>suppliercenter/ws/resources/products/count)
+
+### Get products per page ###
+* URL: URL: <host port>/appContext/resources/products/pageIndex={pageIndex}/offset={offset}
+* Method: GET
+* Descriprion: Get products per page by offset
+* URL params:
+     * Required:
+          * pageIndex: [Integer] 
+          * offset: [Integer] 
+     * Example:
+          * pageIndex = 1
+          * offset = 10
+* Response example:
+     * Content:
+```
+<products>
+     <product>
+	   <id>101</id>
+	   <name>TV Smart LED</name>
+	   <price>328</price>
+	   <supplier>
+		   <id>51</id>
+		   <name>Samsung</name>
+		   <email>sam@samsung.com</email>
+		   <contactDetails>Bucharest, Romania</contactDetails>
+		   <active>true</active>
+	   </supplier>
+     </product>
+.......
+<products>
+``` 
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/products/pageIndex=1/offset=10)
