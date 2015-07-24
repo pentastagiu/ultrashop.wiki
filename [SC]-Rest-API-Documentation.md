@@ -16,6 +16,7 @@
     - [Count products](#count-products)
     - [Get products per page](#get-products-per-page)
   - [Supplier](#supplier)
+    - [Get suppliers](#get-suppliers)
 
 
 
