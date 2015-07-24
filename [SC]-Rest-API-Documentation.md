@@ -18,7 +18,9 @@
   - [Supplier](#supplier)
     - [Get suppliers](#get-suppliers)
     - [Get supplier by id](#get-supplier-by-id)
-
+    - [Post supplier](#post-supplier)
+    - [Put supplier](#put-supplier)
+    - [Delete supplier](#delete-supplier)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
@@ -374,3 +376,21 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers/51](<address>suppliercenter/ws/resources/suppliers/51)
+
+### Post supplier ###
+* URL: <host port>/appContext/resources/suppliers/{id}
+* Method: Post
+* Description: Post supplier
+* Request example: 
+     * Content: 
+```
+<supplier>
+     <id>51</id>
+     <name>Samsung</name>
+     <email>sam@samsung.com</email>
+     <contactDetails>Bucharest, Romania</contactDetails>
+     <active>true</active>
+</supplier>
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
