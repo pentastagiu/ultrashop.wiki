@@ -82,4 +82,4 @@ The current aproach will produce web services that can be consumed by clients on
 ### Model implementation ###
  As mentioned before, the data is stored in an Oracle database. The connection between the database and the application is realized using the Java Persistence Application Programming Interface ( API) and the Java Persistence API Repository. The JPA framework is used to create the model of the application viewed from a database perspective. The following illustration presents the primary models and their links in the database.
 
-![technical2.png](https://bitbucket.org/repo/rynr4n/images/3443296161-technical2.png)
+![technical2.png](http://i.imgur.com/FUriVp5.png)
