@@ -676,3 +676,44 @@ This document describes the REST services and resources provided by the applicat
  
    * Sample call:
   [<address>suppliercenter/ws/resources/stocks](<address>suppliercenter/ws/resources/stocks)
+
+### Get stocks by supplier id ###
+* URL: <host port>/appContext/resources/stocks/supplier/{id}
+* Method = GET
+* Description: Get all stocks from a particular supplier
+* URL params: 
+     * Required: supplier id [Integer]
+     * Example: id = 104
+* Response example:
+     * Content: 
+```
+<stocks>
+	<stock>
+		<id>107</id>
+		<product>
+			<id>105</id>
+			<name>Mouse</name>
+			<price>29</price>
+			<supplier>
+				<id>104</id>
+				<name>Microsoft</name>
+				<email>m.mic@microsoft.com</email>
+				<contactDetails>Bucharest, Romania</contactDetails>
+				<active>true</active>
+			</supplier>
+		</product>
+		<amount>64</amount>
+		<supplier>
+			<id>104</id>
+			<name>Microsoft</name>
+			<email>m.mic@microsoft.com</email>
+			<contactDetails>Bucharest, Romania</contactDetails>
+			<active>true</active>
+		</supplier>
+	</stock>
+...........
+</stocks>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/stocks/supplier/106](<address>suppliercenter/ws/resources/stocks/supplier/106)
