@@ -379,7 +379,7 @@ This document describes the REST services and resources provided by the applicat
 
 ### Post supplier ###
 * URL: <host port>/appContext/resources/suppliers
-* Method: Post
+* Method: POST
 * Description: Post supplier
 * Request example: 
      * Content: 
@@ -397,7 +397,7 @@ This document describes the REST services and resources provided by the applicat
 
 ### Put supplier ###
 * URL: <host port>/appContext/resources/suppliers
-* Method: Put
+* Method: PUT
 * Description: Put supplier
 * Request example: 
      * Content: 
