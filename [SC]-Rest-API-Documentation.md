@@ -641,3 +641,38 @@ This document describes the REST services and resources provided by the applicat
  
    * Sample call:
   [<address>suppliercenter/ws/resources/stocks](<address>suppliercenter/ws/resources/stocks)
+
+### Delete stock ###
+* URL: <host port>/appContext/resources/stocks
+* Method = DELETE
+* Description: Delete a stock
+* Request example:
+     * Content: 
+```
+<stock>
+	<id>106</id>
+	<product>
+		<id>11</id>
+		<name>Telephone S6</name>
+		<price>532</price>
+		<supplier>
+			<id>51</id>
+			<name>Samsung</name>
+			<email>sam@samsung.com</email>
+			<contactDetails>Bucharest, Romania</contactDetails>
+			<active>true</active>
+		</supplier>
+	</product>
+	<amount>54</amount>
+	<supplier>
+		<id>51</id>
+		<name>Samsung</name>
+		<email>sam@samsung.com</email>
+		<contactDetails>Bucharest, Romania</contactDetails>
+		<active>true</active>
+	</supplier>
+</stock>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/stocks](<address>suppliercenter/ws/resources/stocks)
