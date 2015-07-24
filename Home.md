@@ -1,4 +1,6 @@
 # Overview #
+This application acts like an e-commerce system and includes the customer site, the supplier center and a showroom, each of them being represented by a software application.
+
 ## Relations between applications ##
 
 ![](http://i.imgur.com/CbkxuU4.jpg)
