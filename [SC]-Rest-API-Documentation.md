@@ -132,17 +132,18 @@ This document describes the REST services and resources provided by the applicat
      * Content: 
 ```
 <product>
-	<id>11</id>
-	<name>telefon</name>
-	<price>3321</price>
+	<id>101</id>
+	<name>TV Smart LED</name>
+	<price>328</price>
 	<supplier>
 		<id>51</id>
-		<name>samsung</name>
+		<name>Samsung</name>
 		<email>sam@samsung.com</email>
-		<contactDetails>samsung cont</contactDetails>
+		<contactDetails>Bucharest, Romania</contactDetails>
 		<active>true</active>
 	</supplier>
 </product>
 ```
+
      * Sample call: 
   [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
