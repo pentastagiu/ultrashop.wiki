@@ -17,7 +17,7 @@
     - [Get products per page](#get-products-per-page)
   - [Supplier](#supplier)
     - [Get suppliers](#get-suppliers)
-
+    - [Get suppliers by id](#get-suppliers-by-id)
 
 
 # Overview #
@@ -342,6 +342,7 @@ This document describes the REST services and resources provided by the applicat
 ```
 <suppliers>
      <supplier>
+          <id>51</id>
           <name>Samsung</name>
           <email>sam@samsung.com</email>
           <contactDetails>Bucharest, Romania</contactDetails>
@@ -352,3 +353,24 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
+
+### Get suppliers by id ###
+* URL: <host port>/appContext/resources/suppliers/{id}
+* Method: GET
+* Description: Get supplier by id
+* URL params: 
+     * Required: id [Integer]
+     * Example: id = 51
+* Response example: 
+     * Content: 
+```
+<supplier>
+     <id>51</id>
+     <name>Samsung</name>
+     <email>sam@samsung.com</email>
+     <contactDetails>Bucharest, Romania</contactDetails>
+     <active>true</active>
+</supplier>
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers/51](<address>suppliercenter/ws/resources/suppliers/51)
