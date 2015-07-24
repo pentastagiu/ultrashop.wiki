@@ -965,3 +965,43 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/orders/count](<address>suppliercenter/ws/resources/orders/count)
  
+### Get orders per page ###
+* URL: <host port>/appContext/resources/orders/pageIndex={pageIndex}/offset={offset}
+* Method = GET
+* Description: Get orders per page by offset
+* URL params:
+     * Required:
+          * pageIndex: [Integer] 
+          * offset: [Integer] 
+     * Example:
+          * pageIndex = 1
+          * offset = 10
+* Response example:
+     * Content: 
+```
+<orders>
+	<order>
+		<id>109</id>
+		<product>
+			<id>105</id>
+			<name>Mouse</name>
+			<price>29</price>
+			<supplier>
+				<id>104</id>
+				<name>Microsoft</name>
+				<email>m.mic@microsoft.com</email>
+				<contactDetails>Bucharest, Romania</contactDetails>
+				<active>true</active>
+			</supplier>
+		</product>
+		<quantity>3</quantity>
+		<expectedDate>2015-07-31</expectedDate>
+		<deliveredDate />
+		<status>PLACED</status>
+	</order>
+.........
+</orders>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10)
