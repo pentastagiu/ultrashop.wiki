@@ -394,3 +394,20 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
+
+### Put supplier ###
+* URL: <host port>/appContext/resources/suppliers
+* Method: Put
+* Description: Put supplier
+* Request example: 
+     * Content: 
+```
+<supplier>
+     <name>Microsoft</name>
+     <email>m.mic@microsoft.com</email>
+     <contactDetails>Bucharest, Romania</contactDetails>
+     <active>true</active>
+</supplier>
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
