@@ -24,6 +24,15 @@
     - [Count active suppliers](#count-active-suppliers)
     - [Count inactive suppliers](#count-inactive-suppliers)
     - [Get suppliers per page](#get-suppliers-per-page)
+  - [Stock](#stock)
+    - [Get stocks](#get-stocks)
+    - [Get stock by id](#get-stock-by-id)
+    - [Put stock](#put-stock)
+    - [Post stock](#post-stock)
+    - [Delete stock](#delete-stock)
+    - [Get stocks by supplier id](#get-stocks-by-supplier-id)
+    - [Count stocks](#count-stocks)
+    - [Get stocks per page](#get-stocks-per-page)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
