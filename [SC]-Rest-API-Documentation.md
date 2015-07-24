@@ -41,6 +41,8 @@
     - [Delete order](#delete-order)
     - [Count orders](#count-orders)
     - [Get orders per page](#get-orders-per-page)
+  - [User](#user)
+    - [Get user by username](#get-user-by-username)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
@@ -1005,3 +1007,4 @@ This document describes the REST services and resources provided by the applicat
  
    * Sample call:
   [<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10)
+
