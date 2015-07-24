@@ -18,7 +18,7 @@ The purpose of this document is to present the functional specifications of the 
 The Supplier center system focuses on creating ways for a operator to be able to manage stock data of a supplier. The application will access data stored in its database and provide an control panel for handle and modify the informations.
 #Functionality#
 
-![functionality.png](https://bitbucket.org/repo/rynr4n/images/2873511664-functionality.png)
+![](http://i.imgur.com/hxAF7pQ.png)
 ## Home Page ##
 
 The welcome page, a main page that contains a greeting message for all guests and users and a short description about the site and its contents. Also there will be mentioned the authors.
