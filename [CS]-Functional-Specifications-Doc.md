@@ -1,21 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
 - [Introduction](#introduction)
 - [Overview](#overview)
 - [Functionality](#functionality)
- - [Home Page](#home-page)
- - [Product page](#product-page)
- - [Order page](#order-page)
- - [Supplier page](#supplier-page)
- - [Stock page](#stock-page)
- - [Operator page](#operator-page)
+  - [Home Page](#home-page)
+  - [Product page](#product-page)
+  - [Search page](#search-page)
+  - [Shopping cart page](#shopping-cart-page)
+  - [Payment page](#payment-page)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+[TOC]
+
 #Introduction#
 
-The purpose of this document is to present the functional specifications of the “Supplier center” module that acts like a control panel design for online store operators use. 
+The purpose of this document is to present the functional specifications of the “ultraShop” module that acts like an e-commerce system viewed in the perspective of the customer.
 #Overview#
 
-The Supplier center system focuses on creating ways for a operator to be able to manage stock data of a supplier. The application will access data stored in its database and provide an control panel for handle and modify the informations.
+The e-commerce system focuses on creating ways for a customer to be able to purchase an item using online transactions. The application will access data stored in its database and provide an environment  for a process such as a payment transaction, history payment, etc. 
 #Functionality#
 
 ![functionality.png](https://bitbucket.org/repo/rynr4n/images/2873511664-functionality.png)
@@ -29,41 +34,38 @@ The welcome page, a main page that contains a greeting message for all guests an
 
 ##  Product page ##
 
-The page contains a grid view of all the products that can be purchased from a specific supplier.In the table is provided the name and price informations.Actions against a product:
+The page contains a grid view of all the products that can be purchased by the user. The products are tagged whether as ”In stock” or “Out of stock” meaning that a product can be added to the shopping cart or not.
 
-* Add product - the operator can create a product for a specific supplier
-* Delete product  - the operator can remove a product that will be permanently deleted from database.Also the stocks related to this product will be deleted.
-* Edit products - the operator can modify the product name, price and supplier
+* View product details - the user can access the product presentation page
+* Add product to shopping cart - the user can add a product that is "In stock" to the shopping cart
+* Filter products by some criteria : the user can filter products by price, name or manufacturer name
+* Sort products by some criteria : the user can sort ascendent or descendent bt price, name or manufacturer name
+* Navigation through a category of products - the products are grouped in an hierarchical categories
 
+## Search page ##
 
-##  Order page ##
+A page that gives you the posibility to find a product by name, price, category, feature, etc in all of the product database.
 
-The page contains a grid view of all the orders made.The table contains informations like product name, the amount, expected date, delivery date and the status.Actions against an order:
+* Search -  search keyword and return resulting products
+* View product details - the user can access the product presentation page
+* Add product to shopping cart - the user can add a product that is "In stock" to the shopping cart
+* Filter products by some criteria : the user can filter products by price, name or manufacturer name
+* Sort products by some criteria : the user can sort ascendent or descendent bt price, name or manufacturer name
+* Navigation through a category of products - the products are grouped in an hierarchical categories
 
-* Register order - the operator can make an order for a specific product
-* Delete order  - the operator can remove a product that will be permanently deleted from database
-* Edit order - the operator can modify the product, product amount, expected date and order status
+## Shopping cart page ##
 
-##  Supplier page ##
+The shopping cart page will reveal the products the user has added to the shopping list, each product will contain the same description from the home page, with link to its description page and at the end of the list the total payment.
 
-The page contains a grid view of all the orders made.The table contains informations like product name, supplier details and email.Actions against a supplier:
+* View product details - the user can access the product presentation page
+* Remove product from shopping cart - the user can remove a product from the shopping cart
+* Type of delivery - the user can pick a transport(with or without extra payment depending on total payment) or a at door delivery
+* Type of payment - the user can select a payment by credit card or in person
+* Place order - the user places an order with the selected products
 
-* Add supplier - register a new supplier that will have its own products
-* Delete supplier  - the operator can remove a supplier that will be set disabled in database.In this way the supplier will be removed from the table but we will maintain informations about him in database.The products and stocks related to this supplier will be permanently deleted from database.
-* Edit supplier - the operator can modify the supplier name, details and email
+## Payment page ##
 
-## Stock page ##
+The payment page will contain fields that need to be completed by the user so that the transaction can  be made using a credit card.
 
-The page contains a grid view of all stocks avaible.The table contains informations like supplier name, his product  name and amount.Actions against a stock:
-
-* Add stock - register a new stock of products for a specific supplier.
-* Delete stock  - the operator can remove a delete a stock.
-* Edit stock - the operator can modify the supplier, the product and amount 
-
-## Operator page ##
-**Admin only**
-
-The page contains a grid view of all operators.The table contains informations about name.
-
-* Add operator - register a opperator.
-* Delete operator - remove the operator from the grid view and database.
+* Validate fields - the input values must respect a credit card pattern
+* Call bank service - the answer received from the credit card bank must be ok
