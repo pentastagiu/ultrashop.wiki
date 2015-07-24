@@ -15,6 +15,7 @@
     - [Delete product](#delete-product)
     - [Count products](#count-products)
     - [Get products per page](#get-products-per-page)
+  - [Supplier](#supplier)
 
 
 
@@ -329,3 +330,24 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/products/pageIndex=1/offset=10)
+
+## Supplier ##
+### Get suppliers ###
+* URL: <host port>/appContext/resources/suppliers
+* Method: GET
+* Description: Get all suppliers
+* Response example: 
+     * Content: 
+```
+<suppliers>
+     <supplier>
+          <name>Samsung</name>
+          <email>sam@samsung.com</email>
+          <contactDetails>Bucharest, Romania</contactDetails>
+          <active>true</active>
+     </supplier>
+.......
+</suppliers>
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
