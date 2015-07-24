@@ -8,6 +8,9 @@
     - [Get authorities by user token](#get-authorities-by-user-token)
   - [Product](#product)
     - [Get products](#get-products)
+    - [Get products by supplier id](#get-products-by-supplier-id)
+    - [Get product by id](#get-product-by-id)
+
 
 
 
@@ -180,3 +183,30 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/products/supplierId=51](<address>suppliercenter/ws/resources/products/supplierId=51)
+
+### Get product by id ###
+* URL: <host port>/appContext/resources/products/{id}
+* Method: GET
+* Description: Find a product by id
+* URL params:
+     * Required: id: [Integer]
+     * Example: id = 101
+* Response example:
+     * Content:
+```
+     <product>
+	   <id>101</id>
+	   <name>TV Smart LED</name>
+	   <price>328</price>
+	   <supplier>
+		   <id>51</id>
+		   <name>Samsung</name>
+		   <email>sam@samsung.com</email>
+		   <contactDetails>Bucharest, Romania</contactDetails>
+		   <active>true</active>
+	   </supplier>
+     </product>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products/101](<address>suppliercenter/ws/resources/products/101)
