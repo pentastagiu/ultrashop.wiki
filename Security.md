@@ -1,3 +1,21 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Overview](#overview)
+  - [Config-File](#config-file)
+    - [applicationContext.xml](#applicationcontextxml)
+    - [web.xml](#webxml)
+  - [Spring Security](#spring-security)
+    - [Filter Overview](#filter-overview)
+    - [Authentication](#authentication)
+      - [Internal (database)](#internal-database)
+      - [Token authentication](#token-authentication)
+      - [Open ID](#open-id)
+      - [LDAP](#ldap)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [TOC]
 # Overview #
 This document describes the spring security provided by the application showroom.
