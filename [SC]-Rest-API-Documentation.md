@@ -411,3 +411,21 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
+
+### Delete supplier ###
+* URL: <host port>/appContext/resources/suppliers
+* Method: DELETE
+* Description: Delete supplier
+* Request example: 
+     * Content: 
+```
+<supplier>
+     <id></id>
+     <name>Microsoft</name>
+     <email>m.mic@microsoft.com</email>
+     <contactDetails>Bucharest, Romania</contactDetails>
+     <active>true</active>
+</supplier>
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers](<address>suppliercenter/ws/resources/suppliers)
