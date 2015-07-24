@@ -1073,3 +1073,19 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/users/operators](<address>suppliercenter/ws/resources/users/operators)
+
+### Change password ###
+* URL: host port>/appContext/resources/users/changePassword
+* Method: POST
+* Description: Change password for an operator
+* Request example:
+     * Content:
+```
+<wrapperUser>
+     <username>admin</username>
+     <password>changedpassword</password>
+</wrapperUser>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/users/changePassword](<address>suppliercenter/ws/resources/users/changePassword)
