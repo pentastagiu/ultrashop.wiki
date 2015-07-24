@@ -1029,4 +1029,4 @@ This document describes the REST services and resources provided by the applicat
 ```
 
    * Sample call:
-  [<address>suppliercenter/ws/resources/users/admin(<address>suppliercenter/ws/resources/users/admin)
+  [<address>suppliercenter/ws/resources/users/admin](<address>suppliercenter/ws/resources/users/admin)
