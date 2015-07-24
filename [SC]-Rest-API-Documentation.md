@@ -444,3 +444,15 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers/count-active](<address>suppliercenter/ws/resources/suppliers/count-active)
+
+### Count inactive suppliers ###
+* URL: <host port>/appContext/resources/suppliers/count-inactive
+* Method: GET
+* Description: Count inactive suppliers
+* Response example: 
+     * Content: 
+```
+183
+```
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers/count-inactive](<address>suppliercenter/ws/resources/suppliers/count-inactive)
