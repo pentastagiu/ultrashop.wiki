@@ -1,5 +1,5 @@
 
-## Relations between ##
+## Relations between applications ##
 
 ![](http://i.imgur.com/CbkxuU4.jpg)
 
