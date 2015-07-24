@@ -46,17 +46,6 @@
 
 * The content view is updated with data fetched from a data table from the "supplies.xhtml" page
 
-## Search
-![search.png](https://bitbucket.org/repo/M6bpA9/images/2877231583-search.png)
-
-* The content view is updated with data fetched from a data table from the "search.xhtml" page
-* By clicking on the item in the table, it will result in opening the description for this product.
-
-## Search in database
-![doSearch.png](https://bitbucket.org/repo/M6bpA9/images/1377098966-doSearch.png)
-
-* Search field allows you to search the database for a product name, a description, a feature and so on.
-
 ## Filters
 ### Orders filters
 ![orderFilter.png](https://bitbucket.org/repo/M6bpA9/images/333840591-orderFilter.png)
@@ -92,14 +81,6 @@
 ![orderControlsCancel.png](https://bitbucket.org/repo/M6bpA9/images/2664303398-orderControlsCancel.png)
 
 * When using this control, the correct order is canceled and each product from that order, is placed in the corresponding stock products.
-
-### Products controls
-#### Product Description
-![productControls.png](https://bitbucket.org/repo/M6bpA9/images/1077291639-productControls.png)
-
-* Every product has a description page which include an overall description, price tag, images, sections with feature descriptions and product specifications.
-
-![description.png](https://bitbucket.org/repo/M6bpA9/images/4184728360-description.png)
 
 ### Supplies controls
 ####  Add products to stock
