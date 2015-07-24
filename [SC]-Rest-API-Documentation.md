@@ -219,20 +219,17 @@ This document describes the REST services and resources provided by the applicat
 * Request example:
      * Content: 
 ```
-<products>
-     <product>
-	   <name>Telephone S6</name>
-	   <price>523</price>
-	   <supplier>
-		   <id>51</id>
-		   <name>Samsung</name>
-		   <email>sam@samsung.com</email>
-		   <contactDetails>Bucharest, Romania</contactDetails>
-		   <active>true</active>
-	   </supplier>
-     </product>
-.......
-<products>
+<product>
+     <name>Telephone S6</name>
+     <price>523</price>
+     <supplier>
+          <id>51</id>
+          <name>Samsung</name>
+          <email>sam@samsung.com</email>
+          <contactDetails>Bucharest, Romania</contactDetails>
+          <active>true</active>
+     </supplier>
+</product>
 ```
 
    * Sample call:
@@ -245,21 +242,17 @@ This document describes the REST services and resources provided by the applicat
 * Request example:
      * Content: 
 ```
-<products>
-     <product>
-	   <id>102</id>
-	   <name>Telephone S6</name>
-	   <price>528</price>
-	   <supplier>
-		   <id>51</id>
-		   <name>Samsung</name>
-		   <email>sam@samsung.com</email>
-		   <contactDetails>Bucharest, Romania</contactDetails>
-		   <active>true</active>
-	   </supplier>
-     </product>
-.......
-<products>
+<product>
+     <name>Telephone S6</name>
+     <price>523</price>
+     <supplier>
+          <id>51</id>
+          <name>Samsung</name>
+          <email>sam@samsung.com</email>
+          <contactDetails>Bucharest, Romania</contactDetails>
+          <active>true</active>
+     </supplier>
+</product>
 ```
 
    * Sample call:
@@ -272,21 +265,17 @@ This document describes the REST services and resources provided by the applicat
 * Request example:
      * Content: 
 ```
-<products>
-     <product>
-	   <id>102</id>
-	   <name>Telephone S6</name>
-	   <price>528</price>
-	   <supplier>
-		   <id>51</id>
-		   <name>Samsung</name>
-		   <email>sam@samsung.com</email>
-		   <contactDetails>Bucharest, Romania</contactDetails>
-		   <active>true</active>
-	   </supplier>
-     </product>
-.......
-<products>
+<product>
+     <name>Telephone S6</name>
+     <price>523</price>
+     <supplier>
+          <id>51</id>
+          <name>Samsung</name>
+          <email>sam@samsung.com</email>
+          <contactDetails>Bucharest, Romania</contactDetails>
+          <active>true</active>
+     </supplier>
+</product>
 ```
 
    * Sample call:
