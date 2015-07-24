@@ -61,7 +61,7 @@ The development of the "Supplier center" application is realised by the use of t
 ## Layers ##
  The data will be stored in an Oracle  database and modeled in a multi-layer architecture.
 
-![functionality5.png](https://bitbucket.org/repo/rynr4n/images/399181697-functionality5.png)
+![functionality5.png](http://i.imgur.com/3BML9qQ.jpg)
 
 ### DAO implementation ###
 
