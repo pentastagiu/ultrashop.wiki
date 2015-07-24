@@ -1,4 +1,32 @@
+!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Overview](#overview)
+- [Primary views](#primary-views)
+    - [Header](#header)
+    - [Content](#content)
+    - [Footer](#footer)
+- [Secondary views](#secondary-views)
+  - [Log in](#log-in)
+  - [Bad credentials](#bad-credentials)
+  - [Orders](#orders)
+  - [Products](#products)
+  - [Supplies](#supplies)
+  - [Filters](#filters)
+    - [Orders filters](#orders-filters)
+    - [Products filters](#products-filters)
+    - [Supplies filters](#supplies-filters)
+  - [Controls](#controls)
+    - [Orders controls](#orders-controls)
+      - [Add product series](#add-product-series)
+      - [Send Documents](#send-documents)
+      - [Cancel order](#cancel-order)
+    - [Supplies controls](#supplies-controls)
+      - [Add products to stock](#add-products-to-stock)
+- [Internationalization](#internationalization)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 # Overview
 * This document describes the Java Server Faces services and the rendered views provided by the application showroom.
 
