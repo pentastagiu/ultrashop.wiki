@@ -456,3 +456,33 @@ This document describes the REST services and resources provided by the applicat
 ```
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers/count-inactive](<address>suppliercenter/ws/resources/suppliers/count-inactive)
+
+### Get suppliers per page ###
+* URL: <host port>/appContext/resources/suppliers/pageIndex={pageIndex}/offset={offset}
+* Method: GET
+* Description: Get suppliers per page by offset
+* URL params:
+     * Required:
+          * pageIndex: [Integer] 
+          * offset: [Integer] 
+     * Example:
+          * pageIndex = 1
+          * offset = 10
+* Response example:
+     * Content:
+
+```
+<suppliers>
+     <supplier>
+          <id>51</id>
+          <name>Samsung</name>
+          <email>sam@samsung.com</email>
+          <contactDetails>Bucharest, Romania</contactDetails>
+          <active>true</active>
+     </supplier>
+.......
+</suppliers>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/suppliers/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/suppliers/pageIndex=1/offset=10)
