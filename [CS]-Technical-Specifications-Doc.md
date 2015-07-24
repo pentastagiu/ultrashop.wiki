@@ -98,9 +98,14 @@ The search feature will use the Sol-r server.
 
 ## Content delivery network ##
 
-The application content will be stored on a cdn accesed with the nginx server. 
+The application content will be stored on a cloud-based image management solution.  
 
 ![nginx-logo-1.png](http://i.imgur.com/RUrT6rT.png)
+
+The images of each product are stored in the folder with name is the id of product:
+![folders](http://i.imgur.com/dZBUrJO.png)
+
+
 
 ### Model implementation ###
  As mentioned before, the data is stored in an Oracle database. The connection between the database and the application is realized using the Java Persistence Application Programming Interface ( API) and the Java Persistence API Repository. The JPA framework is used to create the model of the application viewed from a database perspective. The following illustration presents the primary models and their links in the database.
