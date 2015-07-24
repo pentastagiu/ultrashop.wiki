@@ -918,3 +918,35 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
  
+### Delete order ###
+* URL: <host port>/appContext/resources/orders
+* Method: DELETE
+* Description: Delete order 
+* Request example:
+     * Content:
+
+```
+<order>
+	<id>11</id>
+	<product>
+		<id>11</id>
+		<name>Telephone S6</name>
+		<price>532</price>
+		<supplier>
+			<id>51</id>
+			<name>Samsung</name>
+			<email>sam@samsung.com</email>
+			<contactDetails>Bucharest, Romania</contactDetails>
+			<active>true</active>
+		</supplier>
+	</product>
+	<quantity>14</quantity>
+	<expectedDate>2015-07-30</expectedDate>
+	<deliveredDate />
+	<status>PLACED</status>
+</order>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
+ 
