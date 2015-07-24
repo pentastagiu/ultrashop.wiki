@@ -6,6 +6,9 @@
     - [Post authorities](#post-authorities)
     - [Put authorities](#put-authorities)
     - [Get authorities by user token](#get-authorities-by-user-token)
+  - [Product](#product)
+    - [Get products](#get-products)
+
 
 
 # Overview #
@@ -119,3 +122,6 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
    [<address>suppliercenter/ws/resources/authorities/isAdmin](<address>suppliercenter/ws/resources/authorities/isAdmin)
+
+## Product ##
+### Get products ###
