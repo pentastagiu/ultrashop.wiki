@@ -1,5 +1,3 @@
-!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [Overview](#overview)
 - [Primary views](#primary-views)
@@ -25,7 +23,7 @@
       - [Add products to stock](#add-products-to-stock)
 - [Internationalization](#internationalization)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Overview
 * This document describes the Java Server Faces services and the rendered views provided by the application showroom.
 
