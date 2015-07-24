@@ -1030,3 +1030,25 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/users/admin](<address>suppliercenter/ws/resources/users/admin)
+
+### Get operators ###
+* URL: <host port>/appContext/resources/users/operators
+* Method: GET
+* Description: Get all operators
+* Response example:
+     * Content:
+```
+<users>
+     <user>
+          <id>52</id>
+          <username>nicu</username>
+          <token>4bf4dc9661c9d4e6ea40f84a15af43a8</token>
+          <usersalt>7455200306</usersalt>
+     </user>
+...........
+</users>
+
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/users/operators](<address>suppliercenter/ws/resources/users/operators)
