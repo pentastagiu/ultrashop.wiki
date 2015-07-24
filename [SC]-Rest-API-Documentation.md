@@ -220,9 +220,8 @@ This document describes the REST services and resources provided by the applicat
 ```
 <products>
      <product>
-	   <id>101</id>
-	   <name>TV Smart LED</name>
-	   <price>328</price>
+	   <name>Telephone S6</name>
+	   <price>523</price>
 	   <supplier>
 		   <id>51</id>
 		   <name>Samsung</name>
