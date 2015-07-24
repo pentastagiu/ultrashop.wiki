@@ -717,3 +717,17 @@ This document describes the REST services and resources provided by the applicat
  
    * Sample call:
   [<address>suppliercenter/ws/resources/stocks/supplier/106](<address>suppliercenter/ws/resources/stocks/supplier/106)
+
+### Count stocks ###
+* URL: <host port>/appContext/resources/stocks/count
+* Method = GET
+* Description:Count all stocks
+* Response example:
+     * Content: 
+```
+145
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/stocks/count](<address>suppliercenter/ws/resources/stocks/count)
+
