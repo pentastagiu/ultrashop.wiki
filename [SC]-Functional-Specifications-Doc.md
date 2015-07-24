@@ -23,10 +23,6 @@ The Supplier center system focuses on creating ways for a operator to be able to
 
 The welcome page, a main page that contains a greeting message for all guests and users and a short description about the site and its contents. Also there will be mentioned the authors.
 
-* Link to product page
-* Link to search  page
-* The offer of the day
-
 ##  Product page ##
 
 The page contains a grid view of all the products that can be purchased from a specific supplier.In the table is provided the name and price informations.Actions against a product:
