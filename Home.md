@@ -5,8 +5,8 @@ This application acts like an e-commerce system and includes the customer site, 
 
 ![](http://i.imgur.com/CbkxuU4.jpg)
 
-#[Supplier center](https://github.com/pentastagiu/ultrashop/wiki/Supplier-center)#
+##[Supplier center](https://github.com/pentastagiu/ultrashop/wiki/Supplier-center)##
 
-#[Customer site](https://github.com/pentastagiu/ultrashop/wiki/Customer-site)#
+##[Customer site](https://github.com/pentastagiu/ultrashop/wiki/Customer-site)##
 
-#[Showroom](https://github.com/pentastagiu/ultrashop/wiki/Showroom)#
+##[Showroom](https://github.com/pentastagiu/ultrashop/wiki/Showroom)##
