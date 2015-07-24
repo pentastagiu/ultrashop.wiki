@@ -12,7 +12,7 @@
     - [Get product by id](#get-product-by-id)
     - [Put product](#put-product)
     - [Post product](#post-product)
-
+    - [Delete product](#delete-product)
 
 
 
@@ -242,6 +242,33 @@ This document describes the REST services and resources provided by the applicat
 * URL: <host port>/appContext/resources/products
 * Method: POST
 * Description: Update a product
+* Request example:
+     * Content: 
+```
+<products>
+     <product>
+	   <id>102</id>
+	   <name>Telephone S6</name>
+	   <price>528</price>
+	   <supplier>
+		   <id>51</id>
+		   <name>Samsung</name>
+		   <email>sam@samsung.com</email>
+		   <contactDetails>Bucharest, Romania</contactDetails>
+		   <active>true</active>
+	   </supplier>
+     </product>
+.......
+<products>
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
+
+### Delete product ###
+* URL: <host port>/appContext/resources/products
+* Method: DELETE
+* Description: Delete a product
 * Request example:
      * Content: 
 ```
