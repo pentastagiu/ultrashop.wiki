@@ -137,7 +137,7 @@ This document describes the REST services and resources provided by the applicat
 	   <name>TV Smart LED</name>
 	   <price>328</price>
 	   <supplier>
-	      	   <id>51</id>
+		   <id>51</id>
 		   <name>Samsung</name>
 		   <email>sam@samsung.com</email>
 		   <contactDetails>Bucharest, Romania</contactDetails>
