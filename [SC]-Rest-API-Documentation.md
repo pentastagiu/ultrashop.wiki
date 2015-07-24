@@ -1008,3 +1008,25 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/orders/pageIndex=1/offset=10)
 
+## User ##
+### Get user by username ###
+* URL: <host port>/appContext/resources/users/{username}
+* Method: GET
+* Description: Get an user by username
+* URL params: 
+     * Required: username [String]
+     * Example: admin
+* Response example:
+     * Content:
+```
+<user>
+	<id>1</id>
+	<username>admin</username>
+	<token>172eee54aa664e9dd0536b063796e54e</token>
+	<usersalt>123</usersalt>
+</user>
+
+```
+
+   * Sample call:
+  [<address>suppliercenter/ws/resources/users/admin(<address>suppliercenter/ws/resources/users/admin)
