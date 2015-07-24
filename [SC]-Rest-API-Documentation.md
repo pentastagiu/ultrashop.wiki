@@ -125,3 +125,24 @@ This document describes the REST services and resources provided by the applicat
 
 ## Product ##
 ### Get products ###
+* URL: <host port>/appContext/resources/products
+* Method: GET
+* Description: Get all products
+* Response example:
+     * Content: 
+```
+<product>
+	<id>11</id>
+	<name>telefon</name>
+	<price>3321</price>
+	<supplier>
+		<id>51</id>
+		<name>samsung</name>
+		<email>sam@samsung.com</email>
+		<contactDetails>samsung cont</contactDetails>
+		<active>true</active>
+	</supplier>
+</product>
+```
+     * Sample call: 
+  [<address>suppliercenter/ws/resources/products](<address>suppliercenter/ws/resources/products)
