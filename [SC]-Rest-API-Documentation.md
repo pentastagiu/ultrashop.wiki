@@ -378,7 +378,7 @@ This document describes the REST services and resources provided by the applicat
   [<address>suppliercenter/ws/resources/suppliers/51](<address>suppliercenter/ws/resources/suppliers/51)
 
 ### Post supplier ###
-* URL: <host port>/appContext/resources/suppliers/{id}
+* URL: <host port>/appContext/resources/suppliers
 * Method: Post
 * Description: Post supplier
 * Request example: 
