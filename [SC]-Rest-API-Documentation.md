@@ -37,8 +37,8 @@
     - [Get orders](#get-orders)
     - [Get order by id](#get-order-by-id)
     - [Put order](#put-order)
-    - [Post order](#Post-order)
-    - [Delete order](#Delete-order)
+    - [Post order](#post-order)
+    - [Delete order](#delete-order)
     - [Count orders](#count-orders)
     - [Get orders per page](#get-orders-per-page)
 
