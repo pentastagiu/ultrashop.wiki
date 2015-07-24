@@ -783,3 +783,40 @@ This document describes the REST services and resources provided by the applicat
  
    * Sample call:
   [<address>suppliercenter/ws/resources/stocks/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/stocks/pageIndex=1/offset=10)
+
+## Order ##
+### Get orders ###
+* URL: <host port>/appContext/resources/orders
+* Method: GET
+* Description: Get all orders
+* Response example:
+     * Content:
+
+```
+<orders>
+	<order>
+		<id>109</id>
+		<product>
+			<id>105</id>
+			<name>Mouse</name>
+			<price>29</price>
+			<supplier>
+				<id>104</id>
+				<name>Microsoft</name>
+				<email>m.mic@microsoft.com</email>
+				<contactDetails>Bucharest, Romania</contactDetails>
+				<active>true</active>
+			</supplier>
+		</product>
+		<quantity>3</quantity>
+		<expectedDate>2015-07-31</expectedDate>
+		<deliveredDate />
+		<status>PLACED</status>
+	</order>
+.........
+</orders>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
+ 
