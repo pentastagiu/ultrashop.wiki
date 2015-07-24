@@ -950,3 +950,18 @@ This document describes the REST services and resources provided by the applicat
    * Sample call:
   [<address>suppliercenter/ws/resources/orders](<address>suppliercenter/ws/resources/orders)
  
+
+### Count orders ###
+* URL: <host port>/appContext/resources/orders/count
+* Method: GET
+* Description: Count all orders
+* Response example:
+     * Content:
+
+```
+183
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/orders/count](<address>suppliercenter/ws/resources/orders/count)
+ 
