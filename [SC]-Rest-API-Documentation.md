@@ -495,3 +495,42 @@ This document describes the REST services and resources provided by the applicat
 
    * Sample call:
   [<address>suppliercenter/ws/resources/suppliers/pageIndex=1/offset=10](<address>suppliercenter/ws/resources/suppliers/pageIndex=1/offset=10)
+
+## Stock ##
+### Get stocks ###
+* URL: <host port>/appContext/resources/stocks
+* Method = GET
+* Description: Get all stocks
+* Response example:
+     * Content: 
+```
+<stocks>
+	<stock>
+		<id>107</id>
+		<product>
+			<id>105</id>
+			<name>Mouse</name>
+			<price>29</price>
+			<supplier>
+				<id>104</id>
+				<name>Microsoft</name>
+				<email>m.mic@microsoft.com</email>
+				<contactDetails>Bucharest, Romania</contactDetails>
+				<active>true</active>
+			</supplier>
+		</product>
+		<amount>64</amount>
+		<supplier>
+			<id>104</id>
+			<name>Microsoft</name>
+			<email>m.mic@microsoft.com</email>
+			<contactDetails>Bucharest, Romania</contactDetails>
+			<active>true</active>
+		</supplier>
+	</stock>
+...........
+</stocks>
+```
+ 
+   * Sample call:
+  [<address>suppliercenter/ws/resources/stocks](<address>suppliercenter/ws/resources/stocks)
