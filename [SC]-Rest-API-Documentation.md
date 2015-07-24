@@ -33,6 +33,14 @@
     - [Get stocks by supplier id](#get-stocks-by-supplier-id)
     - [Count stocks](#count-stocks)
     - [Get stocks per page](#get-stocks-per-page)
+  - [Order](#order)
+    - [Get orders](#get-orders)
+    - [Get order by id](#get-order-by-id)
+    - [Put order](#put-order)
+    - [Post order](#Post-order)
+    - [Delete order](#Delete-order)
+    - [Count orders](#count-orders)
+    - [Get orders per page](#get-orders-per-page)
 
 # Overview #
 This document describes the REST services and resources provided by the application SupplierCenter.
