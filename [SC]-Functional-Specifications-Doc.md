@@ -17,7 +17,8 @@ The purpose of this document is to present the functional specifications of the 
 
 The Supplier center system focuses on creating ways for a operator to be able to manage stock data of a supplier. The application will access data stored in its database and provide an control panel for handle and modify the informations.
 #Functionality#
-CRUD(Create/Read/Update/Delete)  
+**CRUD(Create/Read/Update/Delete) ** 
+
 ![](http://i.imgur.com/hxAF7pQ.png)
 ## Home Page ##
 
