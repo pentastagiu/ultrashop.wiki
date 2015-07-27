@@ -23,11 +23,11 @@ The Supplier center system focuses on creating ways for a operator to be able to
 ![](http://i.imgur.com/hxAF7pQ.png)
 ## Home Page ##
 
-The welcome page, a main page that contains a greeting message for all guests and users and a short description about the site and its contents. Also there will be mentioned the authors.
+The welcome page - a main page that contains a greeting message for all guests and users and a short description about the site and its contents. Also there will be mentioned the authors.
 
 ##  Product page ##
 
-The page contains a grid view of all the products that can be purchased from a specific supplier.In the table is provided the name and price informations.Actions against a product:
+The page contains a grid view of all the products that can be purchased from a specific supplier.In the table is provided the name and price information. Actions against a product:
 
 * Add product - the operator can create a product for a specific supplier
 * Delete product  - the operator can remove a product that will be permanently deleted from database.Also the stocks related to this product will be deleted.
@@ -36,7 +36,7 @@ The page contains a grid view of all the products that can be purchased from a s
 
 ##  Order page ##
 
-The page contains a grid view of all the orders made.The table contains informations like product name, the amount, expected date, delivery date and the status.Actions against an order:
+The page contains a grid view of all the orders made.The table contains information like product name, the amount, expected date, delivery date and the status.Actions against an order:
 
 * Register order - the operator can make an order for a specific product
 * Delete order  - the operator can remove a product that will be permanently deleted from database
@@ -44,15 +44,15 @@ The page contains a grid view of all the orders made.The table contains informat
 
 ##  Supplier page ##
 
-The page contains a grid view of all the orders made.The table contains informations like product name, supplier details and email.Actions against a supplier:
+The page contains a grid view of all the orders made.The table contains information like product name, supplier details and email.Actions against a supplier:
 
 * Add supplier - register a new supplier that will have its own products
-* Delete supplier  - the operator can remove a supplier that will be set disabled in database.In this way the supplier will be removed from the table but we will maintain informations about him in database.The products and stocks related to this supplier will be permanently deleted from database.
+* Delete supplier  - the operator can remove a supplier that will be set disabled in database.In this way the supplier will be removed from the table but we will maintain information about him in database.The products and stocks related to this supplier will be permanently deleted from database.
 * Edit supplier - the operator can modify the supplier name, details and email
 
 ## Stock page ##
 
-The page contains a grid view of all stocks avaible.The table contains informations like supplier name, his product  name and amount.Actions against a stock:
+The page contains a grid view of all stocks available.The table contains information like supplier name, his product  name and amount.Actions against a stock:
 
 * Add stock - register a new stock of products for a specific supplier.
 * Delete stock  - the operator can remove a delete a stock.
@@ -63,5 +63,5 @@ The page contains a grid view of all stocks avaible.The table contains informati
 
 The page contains a grid view of all operators.
 
-* Add operator - register a opperator.
+* Add operator - register a operator.
 * Delete operator - remove the operator from the grid view and database.
