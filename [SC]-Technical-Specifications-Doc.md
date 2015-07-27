@@ -20,7 +20,7 @@ The purpose of this document is to present the technical specifications of the "
 
 # Overview #
 
-"Supplier center" is a web application that will be developped in a Java runtime environment. It will be realized using both back-end and front-end elements.
+"Supplier center" is a web application that will be developed in a Java runtime environment. It will be realized using both back-end and front-end elements.
 
 ![technical4.png](http://i.imgur.com/mdR6B4B.png)
 
@@ -35,12 +35,12 @@ For the application to work under normal behavior, there are recommended the fol
 
 # Techonogies #
 
-The development of the "Supplier center" application is realised by the use of the following stack of technologies:
+The development of the "Supplier center" application is realized by the use of the following stack of technologies:
 
 * Java Enterprise Edition
 * Oracle Database 11g
 * Spring Framework
-* Jersey - current aproach
+* Jersey - current approach
 * JPA Framework
 * Apache Tomcat
 * AngularJs
@@ -50,11 +50,11 @@ The development of the "Supplier center" application is realised by the use of t
 
 # Operating Environment #
 
-"Supplier cennter" will be developped in Java so it will be very cross platform compatible. End-users shouldn't have any problem connecting to it. For it to work properly the developer should have a compatible  version of Java Runtime Environment  installed on their system and an Internet Browser. 
+"Supplier center" will be developed in Java so it will be very cross platform compatible. End-users shouldn't have any problem connecting to it. For it to work properly the developer should have a compatible  version of Java Runtime Environment  installed on their system and an Internet Browser. 
 
 # Environment usage and dependencies #
 
-"Supplier center" wil be developped in Eclipse, as a Maven Web application. The project will be deployed on the Apache Tomcat  server. There will be used dependencies for data base connection, Spring  and Java Server Faces integration.
+"Supplier center" will be developed in Eclipse, as a Maven Web application. The project will be deployed on the Apache Tomcat  server. There will be used dependencies for data base connection, Spring  and Java Server Faces integration.
 
 # Implementation #
 
@@ -69,15 +69,15 @@ The Data  Access Object layer contains an interface for each model and extends t
 
 ### Service implementation ###
 
-The service layer contains the business logic for the "Supplier center" application. The service is an interface, recognized as a Spring component by adnotating it with @ Service and implemented by a java class. It communicates with the DAO layer by autowiring a DAO instance. The principle is Dependency Injection.
+The service layer contains the business logic for the "Supplier center" application. The service is an interface, recognized as a Spring component by annotating it with @ Service and implemented by a java class. It communicates with the DAO layer by autowiring a DAO instance. The principle is Dependency Injection.
 
-### Bean implementation - first aproach ###
+### Bean implementation - first approach ###
 
-The managed bean layer is responsible for creating the graphic user interface. It comunicates  with the service layer
-by creating a ManagedProperty with the name of service used. The view pages are created using JSF elements  from the Primefaces API. This was the first aproach for the business logic behind "Supplier center".
+The managed bean layer is responsible for creating the graphic user interface. It communicates  with the service layer
+by creating a ManagedProperty with the name of service used. The view pages are created using JSF elements  from the Primefaces API. This was the first approach for the business logic behind "Supplier center".
 
-### Web Services - current aproach ###
-The current aproach will produce web services that can be consumed by clients only by knowing the uniform resurce locator. It communicates with the service layer by autowiring s service instance. The principle is Dependec Injection.
+### Web Services - current approach ###
+The current approach will produce web services that can be consumed by clients only by knowing the uniform resurce locator. It communicates with the service layer by autowiring s service instance. The principle is Dependency Injection.
 
 ### Model implementation ###
  As mentioned before, the data is stored in an Oracle database. The connection between the database and the application is realized using the Java Persistence Application Programming Interface ( API) and the Java Persistence API Repository. The JPA framework is used to create the model of the application viewed from a database perspective. The following illustration presents the primary models and their links in the database.
