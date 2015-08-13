@@ -1,19 +1,19 @@
-
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
 - [Overview](#overview)
 - [Requirements](#requirements)
-  - [Login](#login)
-  - [Employee Tracking](#employee-tracking)
-  - [Scan products (barcode)](#scan-products-bar-code)
   - [Payment](#payment)
-  - [Register Order](#register-order)
-  - [Cancel Order](#cancel-order)
-  - [Set delivered](#set-delivered)
+  - [Scan products (barcode)](#scan-products-barcode)
+  - [Cash drawer](#cash-drawer)
+  - [Daily/Session balance](#dailysession-balance)
+  - [Receipt printer](#receipt-printer)
   - [Validate discount](#validate-discount)
+  - [Manage Orders](#manage-orders)
 
-
-
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 #Introduction#
 
@@ -28,9 +28,9 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 * Cash
 * Card
 
-## Cash drawer ##
-
 ## Scan products (barcode) ##
+
+## Cash drawer ##
 
 ## Daily/Session balance  ##
 
