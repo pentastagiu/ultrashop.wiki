@@ -40,6 +40,8 @@ Track employee attendance and sales easily by them simply logging-on to a termin
 
 ## Receipt printer ##
 
+Every transaction ends with a receipt for the customer. Having a printer go down is one of the most crippling things to any POS system. Making sure you have a receipt printer that'll support your print volume and is easy to use is essential. 
+
 ## Validate discount ##
 
 ## Manage Orders ##
