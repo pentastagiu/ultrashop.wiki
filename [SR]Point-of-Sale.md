@@ -28,7 +28,7 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 * Cash
 * Card
 
-## Cash Drawer ##
+## Cash changer ##
 
 ## Scan products (barcode) ##
 
