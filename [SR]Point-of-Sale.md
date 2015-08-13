@@ -48,6 +48,8 @@ Every transaction ends with a receipt for the customer. Having a printer go down
 
 ## Validate discount ##
 
+The laser scanner will read the code from discount card and will apply the specified percent of discount to the product price and the finale price will be recalculate.
+
 ## Manage Orders ##
  
  Actions against an order:
