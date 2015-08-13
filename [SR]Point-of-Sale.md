@@ -26,7 +26,7 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 
 ## Payment ##
 * Cash
-* Card -  Card based payments are just as common as cash today so every POS system needs a means to quickly read credit/debit cards to process them.
+* Card - card based payments are just as common as cash today so every POS system needs a means to quickly read credit/debit cards to process them.
 
 ## Scan products (barcode) ##
 
