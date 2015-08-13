@@ -39,3 +39,5 @@ Track employee attendance and sales easily by them simply logging-on to a termin
 ## Validate discount ##
 
 ## Manage Orders ##
+
+## Cash Drawer ##
