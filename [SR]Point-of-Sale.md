@@ -30,6 +30,8 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 
 ## Scan products (barcode) ##
 
+ Scanners are a crucial part of many POS systems to quickly enter items and speed up the check-out process. The standard laser scanner will read all the UPC codes on products but with the expanding need for age verification, couponing, and loyalty card scanning.
+
 ## Cash drawer ##
 
 ## Daily/Session balance  ##
