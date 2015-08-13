@@ -28,7 +28,10 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 * Roles
 
 ## Employee Tracking ##
+
+Track employee attendance and sales easily by them simply logging-on to a terminal. All this information can be reported on or exported to accounting software for payroll processing.
 ## Scan products (barcode) ##
+
 ## Payment ##
 * Cash
 * Card
