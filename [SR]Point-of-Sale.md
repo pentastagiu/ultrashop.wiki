@@ -1,4 +1,21 @@
 
+
+- [Introduction](#introduction)
+- [Overview](#overview)
+- [Requirements](#requirements)
+  - [Login](#login)
+  - [Employee Tracking](#employee-tracking)
+  - [Save session](#save-session)
+  - [Scan products (bar code)](#scan-products-bar-code)
+  - [Payment](#payment)
+  - [Register Order](#register-order)
+  - [Cancel Order](#cancel-order)
+  - [Set delivered](#set-delivered)
+  - [Validate discount](#validate-discount)
+
+
+
+
 #Introduction#
 
 The purpose of this document is to present the functionality and requirements for a Point of Sale system (POS) for Ultrashop.
