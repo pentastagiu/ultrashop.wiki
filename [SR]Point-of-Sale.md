@@ -5,7 +5,6 @@
 - [Requirements](#requirements)
   - [Login](#login)
   - [Employee Tracking](#employee-tracking)
-  - [Save session](#save-session)
   - [Scan products (bar code)](#scan-products-bar-code)
   - [Payment](#payment)
   - [Register Order](#register-order)
@@ -29,7 +28,6 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 * Roles
 
 ## Employee Tracking ##
-## Save session ##
 ## Scan products (bar code) ##
 ## Payment ##
 * Cash
