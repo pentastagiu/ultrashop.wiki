@@ -49,3 +49,8 @@ Every transaction ends with a receipt for the customer. Having a printer go down
 ## Validate discount ##
 
 ## Manage Orders ##
+ 
+ Actions against an order:
+* Register order - the operator can make an order for a costumer
+* Cancel order  - the operator can remove a product from order list.
+* Edit order - the operator can modify the product, product amount, expected date and order status.
