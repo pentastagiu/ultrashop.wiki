@@ -34,6 +34,8 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 
 ## Cash drawer ##
 
+The cash drawer is the simplest component to any POS system but having a secure place to keep cash, checks, and credit card receipts throughout the sales day is essential.
+
 ## Daily/Session balance  ##
 
 Track employee attendance and sales easily by them simply logging-on to a terminal. All this information can be reported on or exported to accounting software for payroll processing.
