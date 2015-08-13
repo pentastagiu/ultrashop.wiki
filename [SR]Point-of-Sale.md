@@ -25,7 +25,9 @@ The Showroom point of sale (POS) is a software which provides a business with a 
 #Requirements#
 
 ## Payment ##
-* Cash
+
+ Once products have been added to the shopping cart, select either Cash or Credit as the payment option to proceed to checkout.
+* Cash - for customers paying by cash or check, simply enter the amount received.
 * Card - card based payments are just as common as cash today so every POS system needs a means to quickly read credit/debit cards to process them.
 
 ## Scan products (barcode) ##
